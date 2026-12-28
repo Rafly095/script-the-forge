@@ -51,7 +51,7 @@ local function tierId(value)
         end
     end
 end
--- The lobby setting only controls a new solo queue. Inside, read the live tier.
+-- The lobby setting only controls a new solo queue. Inside, read the live tier."Ewalkerite","Fireatacckite","Aidaite"
 local entryTier=tierId(config.EntryDifficulty) or 4
 local pc = require(controllers:WaitForChild("PlayerController"))
 local invOK,inv = pcall(require,ui:WaitForChild("Inventory",20))
@@ -60,7 +60,7 @@ local oreNames = {}
 for _, item in pairs(require(data:WaitForChild("Ore"))) do
     if type(item)=="table" and item.Name then oreNames[item.Name]=item end
 end
-local targetNames = {"Ewalkerite","Fireatacckite","Aidaite"}
+local targetNames = {"Eclipse Stone"}
 local targetOres = {}
 for _,id in ipairs(targetNames) do targetOres[id]=true end
 
