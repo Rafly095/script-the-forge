@@ -60,7 +60,7 @@ local oreNames = {}
 for _, item in pairs(require(data:WaitForChild("Ore"))) do
     if type(item)=="table" and item.Name then oreNames[item.Name]=item end
 end
-local targetNames = {"Eclipse Stone"}
+local targetNames = {"eclipse_stone"}
 local targetOres = {}
 for _,id in ipairs(targetNames) do targetOres[id]=true end
 
